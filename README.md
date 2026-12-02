@@ -1,1 +1,1 @@
-# mindf
+# mindful
